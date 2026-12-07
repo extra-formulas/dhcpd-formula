@@ -18,7 +18,7 @@ Debian:
 
 RedHat:
   config: /etc/dhcp/dhcpd.conf
-  server: dhcp
+  server: dhcp-server
   service: dhcpd
   service_config: /etc/systemd/system/dhcpd.service.d/override.conf
 
